@@ -1,0 +1,77 @@
+{
+  "lastData": [
+    {
+      "id": "z545947166",
+      "title": "ヨネックス ブイコアYONEX VCORE 2023年モデル グリップ2 限定モデル",
+      "price": 17400,
+      "likeCount": 7,
+      "openTime": "2026-01-20T09:27:50+09:00",
+      "endTime": "2027-01-20T09:27:50+09:00",
+      "thumbnailImageUrl": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0204/users/34d28b3254d8f938550818eb2aefab1dd1476aae/i-img1188x1200-17762105187482q6vbm.jpg?pri=s&w=298&h=298&ccw=298&cch=298&fill=1&fw=298&fh=298&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+      "imageCount": 12,
+      "category": {
+        "id": 16272,
+        "name": "硬式",
+        "path": [
+          {
+            "id": 1,
+            "name": "shopping"
+          },
+          {
+            "id": 2512,
+            "name": "スポーツ"
+          },
+          {
+            "id": 3258,
+            "name": "テニス"
+          },
+          {
+            "id": 16270,
+            "name": "ラケット"
+          },
+          {
+            "id": 16272,
+            "name": "硬式"
+          }
+        ],
+        "productCategoryId": 16094
+      },
+      "brand": {
+        "id": 102066,
+        "name": "YONEX"
+      },
+      "sellerId": "p62414809",
+      "itemStatus": "OPEN",
+      "isPriceDown": true,
+      "hashtag": [
+        "グリップ2",
+        "yonex",
+        "テニスラケット",
+        "ブイコア",
+        "ブイコア98"
+      ],
+      "catalogId": "z44dugr5vg",
+      "log": {
+        "etc": "uuid=8466b9af-0bd7-4f11-a9bf-eae373404f80,p=17400,etm=1800404870,stm=1768868870,vsc=0.11095196394990943,pv=32,imp=115,pvImpUnixtime=1780938217"
+      },
+      "seller": {
+        "id": "p62414809",
+        "goodRatio": 100,
+        "numRating": 24
+      },
+      "condition": "used10",
+      "isFirstSubmit": false,
+      "isSparkleSubmit": true,
+      "isTargetCountDownCampaign": false,
+      "isBulkPurchaseItem": false,
+      "isImageLarge": false
+    }
+  ],
+  "state": {
+    "errorCount": 574,
+    "lastError": "timeout of 15000ms exceeded",
+    "lastErrorAt": "2026-06-09T12:14:39.462Z"
+  },
+  "version": 1,
+  "updatedAt": "2026-06-09T16:10:54.041Z"
+}
